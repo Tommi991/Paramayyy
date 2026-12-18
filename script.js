@@ -6,10 +6,10 @@ const musicBtn = document.getElementById("musicBtn");
 musicBtn.addEventListener("click", () => {
     if (music.paused) {
         music.play();
-        musicBtn.textContent = "♫ Pausar nuestra canción";
+        musicBtn.textContent = "♫ Pausar canción";
     } else {
         music.pause();
-        musicBtn.textContent = "♫ Reproducir nuestra canción";
+        musicBtn.textContent = "♫ Reproducir canción";
     }
 });
 
