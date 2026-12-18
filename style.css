@@ -1,0 +1,853 @@
+
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Playfair+Display:wght@500;600;700&display=swap');
+
+/* =========================
+   CONFIGURACIÓN GENERAL
+========================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #F3F7FC;
+    color: #34465D;
+    font-family: 'DM Sans', sans-serif;
+    overflow-x: hidden;
+}
+
+/* =========================
+   PORTADA
+========================= */
+
+.hero {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 30px 20px;
+
+    background:
+        radial-gradient(circle at 20% 20%, #DCEBFA, transparent 40%),
+        radial-gradient(circle at 80% 80%, #C9DDF2, transparent 40%),
+        #F3F7FC;
+}
+
+.subtitle,
+.section-label {
+    font-size: 11px;
+    letter-spacing: 4px;
+    color: #638DB8;
+    font-weight: bold;
+}
+
+.hero h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(38px, 7vw, 72px);
+    margin: 25px 0;
+    color: #243B59;
+}
+
+.hero p {
+    max-width: 450px;
+    line-height: 1.8;
+    color: #667D98;
+}
+
+.music-btn {
+    margin-top: 35px;
+    padding: 15px 28px;
+    border: none;
+    border-radius: 30px;
+    background: #416B9A;
+    color: white;
+    cursor: pointer;
+    transition: .3s;
+    font-family: inherit;
+    font-size: 14px;
+}
+
+.music-btn:hover {
+    background: #243B59;
+    transform: translateY(-3px);
+}
+
+.scroll {
+    position: absolute;
+    bottom: 25px;
+    font-size: 25px;
+    color: #416B9A;
+    animation: bounce 1.5s infinite;
+}
+
+@keyframes bounce {
+    50% {
+        transform: translateY(8px);
+    }
+}
+
+/* =========================
+   SECCIONES
+========================= */
+
+section {
+    padding: 100px 20px;
+    text-align: center;
+}
+
+section h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(28px, 5vw, 42px);
+    margin: 20px 0 45px;
+    color: #243B59;
+}
+
+/* =========================
+   CONTADOR
+========================= */
+
+.counter-section {
+    background: #FFFFFF;
+}
+
+.counter {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.counter div {
+    background: #F0F6FC;
+    border: 1px solid #D9E7F5;
+    border-radius: 15px;
+    padding: 25px;
+    min-width: 110px;
+    transition: .3s;
+}
+
+.counter div:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px #416B9A18;
+}
+
+.counter strong {
+    display: block;
+    font-size: 35px;
+    color: #416B9A;
+}
+
+.counter span {
+    font-size: 12px;
+    color: #71869F;
+}
+
+.since {
+    margin-top: 30px;
+    color: #638DB8;
+}
+
+/* =========================
+   GALERÍA DE FOTOS
+========================= */
+
+.gallery-section {
+    background: #F3F7FC;
+}
+
+.gallery {
+    max-width: 1000px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+}
+
+.photo {
+    height: 330px;
+    overflow: hidden;
+    border-radius: 18px;
+    box-shadow: 0 8px 25px #243B5918;
+    cursor: pointer;
+    background: #DCEBFA;
+}
+
+.photo img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: .5s;
+}
+
+.photo:hover img {
+    transform: scale(1.07);
+}
+
+.gallery-note {
+    margin-top: 35px;
+    color: #71869F;
+    font-style: italic;
+}
+
+/* =========================
+   CARTA
+========================= */
+
+.letter-section {
+    background: #E7F0FA;
+}
+
+.envelope {
+    max-width: 550px;
+    margin: auto;
+    position: relative;
+    min-height: 400px;
+    border-radius: 15px;
+}
+
+.letter {
+    background: #FFFFFF;
+    padding: 45px 35px;
+    border-radius: 15px;
+    text-align: left;
+    line-height: 1.9;
+    box-shadow: 0 10px 30px #243B5920;
+}
+
+.letter h3 {
+    text-align: center;
+    font-family: 'Playfair Display', serif;
+    font-size: 27px;
+    color: #416B9A;
+    margin-bottom: 25px;
+}
+
+.letter p {
+    margin-bottom: 18px;
+}
+
+.signature {
+    display: block;
+    text-align: right;
+    color: #416B9A;
+    margin-top: 25px;
+    font-family: 'Playfair Display', serif;
+}
+
+.letter-cover {
+    position: absolute;
+    inset: 0;
+    background: #416B9A;
+    border-radius: 15px;
+    color: white;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 25px;
+
+    transition: .8s;
+}
+
+.letter-cover span {
+    font-family: 'Playfair Display', serif;
+    font-size: 32px;
+}
+
+.letter-cover button {
+    padding: 13px 25px;
+    border: 1px solid white;
+    border-radius: 25px;
+    background: transparent;
+    color: white;
+    cursor: pointer;
+    font-family: inherit;
+    transition: .3s;
+}
+
+.letter-cover button:hover {
+    background: white;
+    color: #416B9A;
+}
+
+.envelope.open .letter-cover {
+    opacity: 0;
+    pointer-events: none;
+    transform: translateY(-30px);
+}
+
+/* =========================
+   PIE DE PÁGINA
+========================= */
+
+footer {
+    padding: 40px 20px;
+    text-align: center;
+    background: #243B59;
+    color: white;
+    line-height: 2;
+}
+
+footer span {
+    font-size: 12px;
+    color: #B9D5F1;
+}
+
+/* =========================
+   VISOR DE FOTOGRAFÍAS
+========================= */
+
+.lightbox {
+    position: fixed;
+    inset: 0;
+    background: #101D2DED;
+    display: none;
+    justify-content: center;
+    align-items: center;
+    z-index: 100;
+    padding: 20px;
+}
+
+.lightbox.active {
+    display: flex;
+}
+
+.lightbox img {
+    max-width: 95%;
+    max-height: 85vh;
+    object-fit: contain;
+    border-radius: 12px;
+}
+
+#closeLightbox {
+    position: absolute;
+    top: 20px;
+    right: 30px;
+    font-size: 40px;
+    color: white;
+    cursor: pointer;
+}
+
+/* =========================
+   CORAZONES ANIMADOS
+========================= */
+
+.hearts {
+    position: fixed;
+    inset: 0;
+    pointer-events: none;
+    z-index: 10;
+    overflow: hidden;
+}
+
+.heart {
+    position: absolute;
+    bottom: -30px;
+    color: #83ADD8;
+    opacity: .6;
+    animation: floatUp 8s linear forwards;
+}
+
+@keyframes floatUp {
+    to {
+        transform: translateY(-110vh) rotate(360deg);
+        opacity: 0;
+    }
+}
+
+/* =========================
+   RESPONSIVE
+========================= */
+
+@media (max-width: 600px) {
+
+    .gallery {
+        grid-template-columns: 1fr;
+    }
+
+    .photo {
+        height: 300px;
+    }
+
+    section {
+        padding: 75px 18px;
+    }
+
+    .counter {
+        gap: 10px;
+    }
+
+    .counter div {
+        min-width: 95px;
+        padding: 18px;
+    }
+
+    .counter strong {
+        font-size: 27px;
+    }
+
+    .letter {
+        padding: 30px 23px;
+    }
+
+    .letter-cover span {
+        font-size: 28px;
+    }
+}
+
+
+
+/* ===== TEMA AZUL OSCURO ===== */
+
+body {
+    background: #DCE6F2;
+    color: #263B55;
+}
+
+.hero {
+    background:
+        radial-gradient(circle at 20% 20%, #405D80, transparent 45%),
+        radial-gradient(circle at 80% 80%, #263F60, transparent 45%),
+        #172B45;
+}
+
+.hero h1 {
+    color: #F0F5FC;
+}
+
+.hero p {
+    color: #C1D1E4;
+}
+
+.subtitle,
+.section-label {
+    color: #789CC5;
+}
+
+.music-btn {
+    background: #527BA8;
+}
+
+.music-btn:hover {
+    background: #345779;
+}
+
+.scroll {
+    color: #B5D0EF;
+}
+
+/* Contador */
+
+.counter-section {
+    background: #E8EFF7;
+}
+
+.counter div {
+    background: #D5E2F1;
+    border-color: #BCCFE4;
+}
+
+.counter strong {
+    color: #345779;
+}
+
+.counter span,
+.gallery-note {
+    color: #536C89;
+}
+
+.since {
+    color: #527BA8;
+}
+
+/* Galería */
+
+.gallery-section {
+    background: #DCE6F2;
+}
+
+.photo {
+    background: #BCCFE4;
+    box-shadow: 0 8px 25px #172B4530;
+}
+
+/* Carta */
+
+.letter-section {
+    background: #BCCDE0;
+}
+
+.letter {
+    background: #EDF3FA;
+    color: #263B55;
+    box-shadow: 0 10px 30px #172B4530;
+}
+
+.letter h3,
+.signature {
+    color: #345779;
+}
+
+.letter-cover {
+    background: #263F60;
+}
+
+.letter-cover button:hover {
+    background: #E4EDF8;
+    color: #263F60;
+}
+
+/* Footer */
+
+footer {
+    background: #14243A;
+    color: #EAF1FA;
+}
+
+footer span {
+    color: #9BB9DC;
+}
+
+/* Corazones */
+
+.heart {
+    color: #8EADD1;
+}
+
+/* Visor de fotos */
+
+.lightbox {
+    background: #0A1524ED;
+}
+
+
+/* =========================
+   CAJA DE REGALO
+========================= */
+
+.gift-stage {
+    padding: 45px 0 30px;
+    perspective: 900px;
+}
+
+.gift-box {
+    position: relative;
+    width: 190px;
+    height: 165px;
+    border: none;
+    background: transparent;
+    cursor: pointer;
+    transform-style: preserve-3d;
+    transition: transform .4s;
+}
+
+.gift-box:hover {
+    transform: translateY(-6px);
+}
+
+.gift-base {
+    position: absolute;
+    bottom: 0;
+    width: 190px;
+    height: 120px;
+    background: #29486D;
+    border-radius: 5px 5px 12px 12px;
+    box-shadow: 0 18px 30px #14243A35;
+    overflow: hidden;
+}
+
+.gift-ribbon {
+    position: absolute;
+    width: 35px;
+    height: 100%;
+    background: #A9C8E9;
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+.gift-front-ribbon {
+    position: absolute;
+    width: 100%;
+    height: 25px;
+    background: #A9C8E9;
+    top: 45px;
+}
+
+.gift-inside {
+    position: absolute;
+    width: 160px;
+    height: 20px;
+    left: 15px;
+    top: 25px;
+    background: #162B46;
+    border-radius: 50%;
+}
+
+.gift-lid {
+    position: absolute;
+    top: 28px;
+    left: -8px;
+    width: 206px;
+    height: 35px;
+    background: #416B9A;
+    border-radius: 7px;
+    z-index: 3;
+    transform-origin: top center;
+    transform-style: preserve-3d;
+    transition: transform 1s cubic-bezier(.2,.8,.2,1);
+    box-shadow: 0 5px 10px #14243A30;
+}
+
+.gift-lid-ribbon {
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 35px;
+    height: 100%;
+    background: #C1D8F0;
+}
+
+.gift-bow {
+    position: absolute;
+    left: 50%;
+    top: -22px;
+    transform: translateX(-50%);
+    width: 65px;
+    height: 28px;
+}
+
+.gift-bow::before,
+.gift-bow::after {
+    content: "";
+    position: absolute;
+    width: 35px;
+    height: 24px;
+    border: 8px solid #A9C8E9;
+    border-radius: 50% 50% 10% 50%;
+}
+
+.gift-bow::before {
+    left: -2px;
+    transform: rotate(25deg);
+}
+
+.gift-bow::after {
+    right: -2px;
+    transform: rotate(65deg) scaleX(-1);
+}
+
+.gift-hint {
+    margin-top: 25px;
+    color: #536C89;
+    font-size: 13px;
+    animation: hintPulse 2s infinite;
+}
+
+@keyframes hintPulse {
+    50% {
+        opacity: .5;
+    }
+}
+
+/* Caja abierta */
+
+#letterSection.opened .gift-lid {
+    transform: rotateX(115deg) translateY(-5px);
+}
+
+#letterSection.opened .gift-box {
+    pointer-events: none;
+}
+
+#letterSection.opened .gift-hint {
+    opacity: 0;
+}
+
+/* =========================
+   CONTENIDO DEL REGALO
+========================= */
+
+.gift-reveal {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 35px;
+    max-width: 950px;
+    margin: 20px auto 0;
+    padding: 20px;
+
+    opacity: 0;
+    visibility: hidden;
+    transform: translateY(35px) scale(.96);
+
+    transition:
+        opacity .9s ease,
+        transform .9s ease,
+        visibility .9s;
+}
+
+#letterSection.opened .gift-reveal {
+    opacity: 1;
+    visibility: visible;
+    transform: translateY(0) scale(1);
+}
+
+/* =========================
+   RAMO DE TULIPANES
+========================= */
+
+.bouquet {
+    flex: 1;
+    max-width: 330px;
+    min-width: 220px;
+    text-align: center;
+}
+
+.tulips {
+    width: 100%;
+    max-width: 280px;
+    height: auto;
+    overflow: visible;
+    filter: drop-shadow(0 12px 12px #172B4520);
+    animation: flowerAppear 1.3s ease both;
+}
+
+.bouquet p {
+    color: #416B9A;
+    font-family: 'Playfair Display', serif;
+    font-style: italic;
+    font-size: 16px;
+    margin-top: 10px;
+}
+
+@keyframes flowerAppear {
+    from {
+        opacity: 0;
+        transform: translateY(25px) scale(.8);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+    }
+}
+
+/* =========================
+   CARTA DESPLEGADA
+========================= */
+
+.letter-card {
+    flex: 1;
+    max-width: 480px;
+    background: #F5F8FC;
+    padding: 40px;
+    border-radius: 15px;
+    text-align: left;
+    color: #263B55;
+    line-height: 1.9;
+    box-shadow: 0 12px 35px #172B4520;
+    border: 1px solid #D4E1F0;
+    animation: letterAppear 1.2s .2s ease both;
+}
+
+.letter-date {
+    display: block;
+    text-align: center;
+    font-size: 10px;
+    letter-spacing: 3px;
+    color: #638DB8;
+    margin-bottom: 20px;
+}
+
+.letter-card h3 {
+    font-family: 'Playfair Display', serif;
+    color: #345779;
+    font-size: 27px;
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+.letter-card p {
+    margin-bottom: 18px;
+}
+
+@keyframes letterAppear {
+    from {
+        opacity: 0;
+        transform: translateY(25px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* =========================
+   ADAPTACIÓN A CELULARES
+========================= */
+
+@media (max-width: 700px) {
+
+    .gift-reveal {
+        flex-direction: column;
+        gap: 25px;
+        padding: 10px;
+    }
+
+    .bouquet {
+        max-width: 260px;
+        min-width: 0;
+    }
+
+    .tulips {
+        max-width: 230px;
+    }
+
+    .letter-card {
+        width: 100%;
+        padding: 28px 23px;
+    }
+
+    .letter-card h3 {
+        font-size: 24px;
+    }
+}
+
+
+
+/* =========================
+   DESAPARICIÓN DE LA CAJA
+========================= */
+
+.gift-stage {
+    transition:
+        opacity .55s ease,
+        transform .75s ease,
+        max-height .8s ease,
+        padding .8s ease,
+        margin .8s ease;
+
+    max-height: 300px;
+    transform-origin: center top;
+}
+
+#letterSection.opened .gift-stage {
+    opacity: 0;
+    transform: translateY(-45px) scale(.85);
+    max-height: 0;
+    padding-top: 0;
+    padding-bottom: 0;
+    margin: 0;
+    overflow: hidden;
+    pointer-events: none;
+}

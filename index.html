@@ -1,0 +1,251 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Para Mayy ❤️</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="hearts" id="hearts"></div>
+
+    <header class="hero">
+        <span class="subtitle">UN PEQUEÑO REGALO PARA VOS</span>
+
+        <h1>Para mi persona favorita ❤️</h1>
+
+        <p>
+            Hay muchos recuerdos que me gustaría guardar para siempre. Estos son algunos:
+        </p>
+
+        <button id="musicBtn" class="music-btn">
+            ♫ Reproducir canción
+        </button>
+
+        <audio id="music" loop>
+            <source src="music/cancion.mp3" type="audio/mpeg">
+        </audio>
+
+        <div class="scroll">
+            ↓
+        </div>
+    </header>
+
+    <main>
+
+        <section class="counter-section">
+            <p class="section-label">DESDE QUE COMENZÓ LO NUESTRO</p>
+            <h2>Cada día con vos cuenta ❤️</h2>
+
+            <div class="counter" id="counter">
+                <div><strong id="days">0</strong><span>Días</span></div>
+                <div><strong id="hours">0</strong><span>Horas</span></div>
+                <div><strong id="minutes">0</strong><span>Minutos</span></div>
+                <div><strong id="seconds">0</strong><span>Segundos</span></div>
+            </div>
+
+            <p class="since">17 de febrero de 2026</p>
+        </section>
+
+        <section class="gallery-section">
+            <p class="section-label">NUESTROS RECUERDOS</p>
+            <h2>Fotos de nosotros</h2>
+
+            <div class="gallery">
+                <div class="photo">
+                    <img src="img/foto1.jpeg" alt="Nuestro recuerdo 1">
+                </div>
+
+                <div class="photo">
+                    <img src="img/foto2.jpeg" alt="Nuestro recuerdo 2">
+                </div>
+
+                <div class="photo">
+                    <img src="img/foto3.jpeg" alt="Nuestro recuerdo 3">
+                </div>
+
+                <div class="photo">
+                    <img src="img/foto4.jpeg" alt="Nuestro recuerdo 4">
+                </div>
+            </div>
+
+            <p class="gallery-note">
+                Y todavía nos quedan muchísimos recuerdos por crear.
+            </p>
+        </section>
+
+
+<section class="letter-section" id="letterSection">
+
+    <p class="section-label">UNA PEQUEÑA SORPRESA</p>
+    <h2>Preparé algo para vos 💙</h2>
+
+    <div class="gift-stage">
+
+        <button class="gift-box" id="giftBox" aria-label="Abrir regalo">
+
+            <div class="gift-inside"></div>
+
+            <div class="gift-base">
+                <div class="gift-ribbon"></div>
+                <div class="gift-front-ribbon"></div>
+            </div>
+
+            <div class="gift-lid">
+                <div class="gift-lid-ribbon"></div>
+                <div class="gift-bow"></div>
+            </div>
+
+        </button>
+
+        <p class="gift-hint" id="giftHint">
+            Tocá la cajita para abrirla
+        </p>
+
+    </div>
+
+    <div class="gift-reveal" id="giftReveal">
+
+        <div class="bouquet">
+
+            <svg viewBox="0 0 300 360"
+                 xmlns="http://www.w3.org/2000/svg"
+                 class="tulips">
+
+                <!-- Envoltorio -->
+                <path d="M65 180 L235 180 L195 320 L105 320 Z"
+                      fill="#7899BC"/>
+
+                <path d="M65 180 L150 225 L235 180"
+                      fill="#A9C4E3"/>
+
+                <path d="M105 320 L150 225 L195 320"
+                      fill="#5C7FA8"/>
+
+                <!-- Tallos -->
+                <g fill="none" stroke="#547F69"
+                   stroke-width="5" stroke-linecap="round">
+
+                    <path d="M150 220 Q130 160 105 90"/>
+                    <path d="M150 220 Q150 140 155 65"/>
+                    <path d="M150 220 Q175 150 205 100"/>
+                    <path d="M150 220 Q105 165 65 130"/>
+                    <path d="M150 220 Q195 165 240 135"/>
+
+                </g>
+
+                <!-- Hojas -->
+                <g fill="#6D987A">
+                    <path d="M125 175 Q75 135 88 110 Q125 125 125 175"/>
+                    <path d="M170 175 Q215 125 225 150 Q210 180 170 175"/>
+                    <path d="M140 195 Q95 180 100 155 Q135 160 140 195"/>
+                    <path d="M175 200 Q205 180 210 165 Q180 165 175 200"/>
+                </g>
+
+                <!-- Tulipán central -->
+                <path d="M155 85
+                         Q130 65 128 35
+                         Q145 45 155 25
+                         Q165 45 183 35
+                         Q182 65 155 85Z"
+                      fill="#477FC1"/>
+
+                <!-- Tulipán izquierdo -->
+                <path d="M105 110
+                         Q80 90 83 62
+                         Q98 70 105 52
+                         Q116 70 132 62
+                         Q130 92 105 110Z"
+                      fill="#6399D4"/>
+
+                <!-- Tulipán derecho -->
+                <path d="M205 120
+                         Q180 100 185 72
+                         Q198 80 205 60
+                         Q216 80 232 72
+                         Q230 102 205 120Z"
+                      fill="#356AA9"/>
+
+                <!-- Tulipán lateral izquierdo -->
+                <path d="M65 145
+                         Q43 125 47 100
+                         Q60 108 67 90
+                         Q77 110 92 102
+                         Q90 130 65 145Z"
+                      fill="#82AAD8"/>
+
+                <!-- Tulipán lateral derecho -->
+                <path d="M240 150
+                         Q215 130 220 105
+                         Q234 113 240 95
+                         Q251 115 266 107
+                         Q264 135 240 150Z"
+                      fill="#568AC5"/>
+
+                <!-- Lazo del ramo -->
+                <path d="M150 260 Q110 225 112 265 Q125 285 150 260"
+                      fill="#D4E4F5"/>
+
+                <path d="M150 260 Q190 225 188 265 Q175 285 150 260"
+                      fill="#D4E4F5"/>
+
+                <circle cx="150" cy="260" r="7" fill="#EDF5FC"/>
+
+            </svg>
+
+            <p>Un ramo de tulipanes para vos 🌷</p>
+
+        </div>
+
+        <article class="letter-card">
+
+            <span class="letter-date">17 DE DICIEMBRE · 10 MESES</span>
+
+            <h3>Felices 10 meses ❤️</h3>
+
+            <p>
+                Parece increíble todo el tiempo que pasó desde
+                que comenzamos lo nuestro.
+                Quiero que sepas lo importante que sos para mí
+                y lo feliz que me hace tenerte conmigo.
+            </p>
+
+            <p>
+                Sé que no todo es perfecto, pero sigo eligiéndote
+                y teniendo ganas de compartir muchas más cosas con vos.
+            </p>
+
+            <p>
+                Gracias por cada risa, cada momento y por formar
+                parte de mi vida.
+            </p>
+
+            <p>
+                Te amo bandaa ❤️
+            </p>
+
+            <span class="signature">Tommi.</span>
+
+        </article>
+
+    </div>
+
+</section>
+
+        <footer>
+            <p>Hecho para vos.</p>
+            <span>17.02.2026 ❤️</span>
+        </footer>
+
+    </main>
+
+    <div class="lightbox" id="lightbox">
+        <span id="closeLightbox">&times;</span>
+        <img id="lightboxImg" src="" alt="Foto ampliada">
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
